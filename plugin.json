@@ -1,0 +1,17 @@
+{
+  "name": "aut-calendar-meeting-prep-briefs",
+  "displayName": "Automated Daily Calendar Briefings and Pre-Meeting Context Packs (Tự động gửi lịch trình buổi sáng và tài liệu chuẩn bị trước cuộc họp)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-calendar-meeting-prep-briefs",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Automated Daily Calendar Briefings and Pre-Meeting Context Packs | Tự động gửi lịch trình buổi sáng và tài liệu chuẩn bị trước cuộc họp - Xây dựng hệ thống tự động tổng hợp lịch họp",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-calendar-meeting-prep-briefs (Tự động gửi lịch trình buổi sáng và tài liệu chuẩn bị trước cuộc họp) to my current task",
+    "Validate inputs and checklist for aut-calendar-meeting-prep-briefs"
+  ]
+}
